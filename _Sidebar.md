@@ -1,0 +1,1 @@
+&copy; Get-Page contributors. All rights reserved
