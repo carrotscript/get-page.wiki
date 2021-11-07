@@ -33,4 +33,4 @@ To get the beta version, you have to add the `beta` in the place of the version.
 
 If you want to modify the code, you need to host it yourself. You can do that by installing it via our source code link:
 
-<a href="https://carrotscript.github.io/get-page/install.js" download>Download LTS</a>
+<a href="https://carrotscript.github.io/get-page/install.js" download="https://carrotscript.github.io/get-page/install.js">Download LTS</a>
