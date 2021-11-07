@@ -1,5 +1,3 @@
-# Tutorial to the Wiki
-
 Did you see that above? That's the title of the page. You can use it to find what we're doing on this page.
 
 There are types of texts:
