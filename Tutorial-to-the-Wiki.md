@@ -16,13 +16,3 @@ Hey! That's a table. We use them to compare types of things.
 Look at the bottom of the page. What do you see? This is a *Discussion Link Section*, or a place where you can ask question, show off, see announcements and more.
 
 That's all!
-
-<br><br>
-<br>
-<br>
-<br>
-
-
-<!-- Discussion link -->
-
-``` Discuss and share here: https://github.com/carrotscript/get-page/discussions```
