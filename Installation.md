@@ -28,3 +28,9 @@ To get the beta version, you have to add the `beta` in the place of the version.
 ```
 <script src="https://cdn.jsdelivr.net/gh/carrotscript/get-page@beta/install.min.js"></script>
 ```
+
+2. Host it yourself
+
+If you want to modify the code, you need to host it yourself. You can do that by installing it via our source code link:
+
+<a href="https://carrotscript.github.io/get-page/install.js" download>Download LTS</a>
